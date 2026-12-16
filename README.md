@@ -1,18 +1,17 @@
 <p align="center">
-  <img src="terminal.svg" width="820" alt="W3F7 · @PowerT-0704。打字动画依次显示 Hello, GitHub.、Building useful tools. 和 Code meets motion.">
+  <img src="yibin.svg" width="100%" alt="W3F7 · Code · Motion · Design。宜宾江畔的蓝调时刻，桥灯渐亮，一艘小船驶过江面。">
 </p>
 
-<h2 align="center">成都理工大学宜宾校区在读学生</h2>
+## 你好，我是 W3F7 👋
 
-<h3>关于我 · About Me</h3>
+我在成都理工大学宜宾校区读书，喜欢写代码，也喜欢剪视频、做动效。
 
-<p>平时喜欢做顺手的桌面小工具，也喜欢折腾 AE 脚本。这里记录我在做的项目和一些小实验。</p>
+回宿舍想让电脑自己连上校园网，剪完片子想顺手换张封面。我的 Windows 小工具就这样一个个写了出来。做后期时，我也会写点 After Effects 脚本，省去重复操作。
 
-<h3>一些项目 · Projects</h3>
+### 精选项目 · Selected Projects
 
-<ul>
-  <li><a href="https://github.com/PowerT-0704/EzQR-Tools"><strong>易码 EzQR-Tools</strong></a> · 桌面二维码识别与生成工具</li>
-  <li><a href="https://github.com/PowerT-0704/CampusLink"><strong>CampusLink</strong></a> · 宜宾校区校园网自动连接与掉线重连</li>
-  <li><a href="https://github.com/PowerT-0704/W3F7-Video-Toolsbar"><strong>Video_Toolsbar</strong></a> · 本地录音转录 封面封装</li>
-</ul>
- 
+- **[微连 We1Link](https://github.com/PowerT-0704/We1Link)** · 宜宾校区校园网自动认证、断线重连与多账号管理，校方和开发者公告分开提醒。
+- **[W3F7 Video Toolsbar](https://github.com/PowerT-0704/W3F7-Video-Toolsbar)** · 给视频加封面，提取音乐封面和歌词，或把录音转成字幕。
+- **[易码 EzQR-Tools](https://github.com/PowerT-0704/EzQR-Tools)** · 离线识别、生成和重构二维码，可导出透明 PNG 或 SVG。
+
+[查看全部项目 →](https://github.com/PowerT-0704?tab=repositories)
